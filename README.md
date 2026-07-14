@@ -1,4 +1,4 @@
-# Robust Vegetable Image Classification Under Common Corruptions
+# Comparative ML Algorithm Benchmarking Study: Vegetable Image Classification Under Common Corruptions
 
 **Course:** Statistical Machine Learning — University of Melbourne  
 **Team:** Sixiao Zhu, Haochen Wang, Manav Gupta
